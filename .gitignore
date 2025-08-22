@@ -1,0 +1,51 @@
+# Dependências
+/node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diretórios temporários
+/tmp/
+/temp/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Build
+/dist/
+/build/
+
+# Cache
+.cache/
+.nyc_output/
+coverage/
+
+# IDEs e editores
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Arquivos de testes
+jest.config.js
+*.test.js
+*.spec.js
+
+# Arquivos de lock alternativos
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Outros
+*.tgz
+*.bak
+*.swp
